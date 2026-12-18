@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: ai-interviewer
+    runtime: docker
+    plan: starter
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: AUTH_DB_PATH
+        value: /var/data/users.db
+      - key: APP_BASE_URL
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: BEY_API_KEY
+        sync: false
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+    disk:
+      name: ai-interviewer-data
+      mountPath: /var/data
+      sizeGB: 1
