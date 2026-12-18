@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Interviewer — deployment-ready package
 
 A Streamlit AI interview practice app with resume-based question generation, video/text interviews, answer scoring, a GenAI-focused Resume Advisor, user accounts, admin user management and email password recovery.
@@ -21,3 +22,7 @@ Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `SMTP_FROM` and `APP
 
 ## Deployment
 See [DEPLOYMENT.md](DEPLOYMENT.md). A Dockerfile and Render Blueprint (`render.yaml`) are included. Keep secrets in your host's environment/secrets settings, not in source control. Use a persistent disk for SQLite; for multi-instance production, migrate to PostgreSQL.
+=======
+# ai-interviewer-main
+Genrative AI Project
+>>>>>>> a484356c63cf74d2c5afcfad5f381407c6650999
